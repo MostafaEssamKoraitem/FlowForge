@@ -6,7 +6,7 @@
     "@angular/build": "21.2.33",
     "@angular/cli": "21.2.33",
     "@angular/common": "21.2.27",
-    "@angular/compiler": "21.2.27",
+    "@angular/compiler": "22.3.3",
     "@angular/compiler-cli": "21.2.27",
     "@angular/core": "21.2.27",
     "@angular/platform-browser": "21.2.27",
