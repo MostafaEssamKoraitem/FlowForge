@@ -9,3 +9,9 @@
 | [FF07](BACKLOG.md#ff07) | S10 | 6 | FF06 | Planned | — |
 | [FF08](BACKLOG.md#ff08) | S10 | 6 | FF07 | Planned | — |
 | [FF09](BACKLOG.md#ff09) | S10 | 6 | FF08 | Planned | — |
+| [FF10](BACKLOG.md#ff10) | FF-E01 | 12–20 | FF09 | Planned | — |
+| [FF11](BACKLOG.md#ff11) | FF-E01 | 12–20 | FF09 | Planned | — |
+| [FF12](BACKLOG.md#ff12) | FF-E02 | 12–20 | FF11 | Planned | — |
+| [FF13](BACKLOG.md#ff13) | FF-E02 | 12–20 | FF10, FF12 | Planned | — |
+| [FF14](BACKLOG.md#ff14) | FF-E03 | 12–20 | FF13 | Planned | — |
+| [FF15](BACKLOG.md#ff15) | FF-E03 | 12–20 | FF14 | Planned | — |
